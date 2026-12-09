@@ -1,0 +1,32 @@
+# ==== 依赖 ====
+node_modules/
+
+# ==== 构建产物 ====
+dist/
+dist-ssr/
+out/
+release/
+coverage/
+
+# ==== 日志 ====
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# ==== 运行时产物 ====
+uploads/
+.uni/
+unpackage/
+
+# ==== 本地环境覆盖(仅保留模板 .env*,含真实密钥的本地覆盖不入库)====
+*.local
+.env.local
+.env.*.local
+
+# ==== 系统 / 编辑器 ====
+.DS_Store
+.idea/
+.vscode/
+*.sublime-*
